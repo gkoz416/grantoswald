@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Popsicle Stick Bridge - ENGR 235</title>
+<meta name="description" content="Front and rear wing design for the Formula SAE car — airfoil theory, CFD, and the 3D aero map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="../index.html" class="wordmark">GKO <span>Class Projects</span></a>
+    <nav class="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="fsae.html">FSAE Aero</a>
+      <a href="class-projects.html">Class Projects</a>
+      <a href="about-me.html">About Me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="block wrap">
+    <a href="class-projects.html" class="back-link">&larr; Back to projects</a>
+    <div class="role">Statics</div>
+    <h1 style="font-size:clamp(1.9rem,4vw,2.8rem); max-width:20ch;">Popsicle Stick Bridge</h1>
+    <p style="color:var(--text-dim); font-size:1.05rem; margin-top:1rem;">
+      Project Goals: Design and build a truss bridge entirely out of popsicle sticks and superglue, focusing on material efficiency rather than maximum
+      strength.
+    </p>
+  </section>
+
+  <hr class="dim-line wrap">
+
+  <!-- ============ GALLERY PLACEHOLDER ============ -->
+  <section class="block wrap">
+    <div class="block-head">
+      <h2>Photo Gallery</h2>
+      <span class="block-note">CAD renders and a photo of the bridge</span>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:1rem;">
+      <img src="../images/mousetrap-car-sw-drawing.png" alt="Hand-Drawn Design">
+      <img src="../images/mousetrap-car-sw-body.png" alt="Whole Bridge FBD">
+      <img src="../images/mousetrap-car-sw-gears.png" alt="CAD Screenshot">
+      <img src="../images/mousetrap-car-irl.png" alt="FEA Screenshot">
+      <img src="../images/mousetrap-car-irl.png" alt="Finished Bridge">
+      <img src="../images/mousetrap-car-irl.png" alt="Me Standing on the Bridge">
+      <img src="../images/mousetrap-car-irl.png" alt="Crushed Bridge">
+    </div>
+  </section>
+
+  <hr class="dim-line wrap">
+
+  <!-- ============ DESIGN PROCESS ============ -->
+  <section class="block wrap">
+    <div class="block-head">
+      <h2>Design process</h2>
+    </div>
+    <div class="process">
+      <div class="step">
+        <span class="step-num">01</span>
+        <div>
+          <h3>Decide on Bridge Design</h3>
+          <p>The team had to have at least three iterations of the bridge before a final bridge was chosen, showing that the final bridge
+          was the best based on force flow, computational ease, and constructability.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">02</span>
+        <div>
+          <h3>SolidWorks FEA Simulations</h3>
+          <p>The design was recreated in SolidWorks using modeled popsicle sticks. Using this model, FEA was run to validate hand calculations for 
+          maximum strength and which member is the critical member. Running FEA in ANSYS Mechanical was also allowed and teams would have been given 5
+          bonus points for using that software instead, but our team did not have time to run FEA in ANSYS.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">03</span>
+        <div>
+          <h3>Bridge Construction</h3>
+          <p>Once the design was finalized and CAD was rendered, the team met to build the bridge. Putting the bridge together by hand meant that it
+          was not an exact replica of the CAD and our ideal design, but it was as close as we could have gotten for prediction accuracy.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">04</span>
+        <div>
+          <h3>Testing with an Instron Machine</h3>
+          <p>All the bridges were put into an Instron machine to compare the predicted failure loads to their actual real-world failure loads. The
+          predicted failure load for our bridge was 1032.25 Newtons, and our bridge held _______ N before buckling.</p>
+        </div>
+      </div>
+       <div class="step">
+        <span class="step-num">05</span>
+        <div>
+          <h3>Report and Presenation</h3>
+          <p>After the test, teams had to report on their design decisions, manufacturing process, and comparison bewteen hand-calculated failure load,
+          simulated failure load, and actual failure load. Included in the report were also improvements to be made for a future iteration of the bridge.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="dim-line wrap">
+
+   <!-- ============ Project Restrictions ============ -->
+  <section class="block wrap">
+    <div class="block-head">
+      <h2>Project Restrictions and Rules</h2>
+    </div>
+    <ul style="color:var(--text-dim); padding-left:1.1rem; max-width:var(--measure);">
+      <li style="margin-bottom:0.6rem;">Popsicle sticks and superglue must be the only materials used</li>
+      <li style="margin-bottom:0.6rem;">Bridge must be between 3 and 5 popsicle sticks long, 1.5 and 3 popsicle sticks tall,
+        and 1 and 1.5 popsicle sticks wide.</li>
+      <li style="margin-bottom:0.6rem;">Popsicle sticks must not be cut or otherwise modified.</li>
+      <li style="margin-bottom:0.6rem;">No more than 50% of the surface area of a popsicle stick can be glued.</li>
+      <li style="margin-bottom:0.6rem;">Free Body Diagrams must be provided to defend all design choices.</li>
+    </ul>
+  </section>
+  
+  <!-- ============ KEY LEARNINGS ============ -->
+  <section class="block wrap">
+    <div class="block-head">
+      <h2>Lessons Learned &amp; Challenges Overcome</h2>
+    </div>
+    <ul style="color:var(--text-dim); padding-left:1.1rem; max-width:var(--measure);">
+      <li style="margin-bottom:0.6rem;">Basic understanding of how to use SolidWorks and MATLAB</li>
+      <li style="margin-bottom:0.6rem;">Time management to allow for unforeseen roadblocks (3D print lab's request log getting heavily backed up)</li>
+      <li style="margin-bottom:0.6rem;"></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 Grant Oswald</span>
+    <span><a href="../index.html">Back to Home</a></span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
