@@ -29,11 +29,11 @@
   <section class="block wrap">
     <a href="../index.html" class="back-link">&larr; Home</a>
     <div class="role">Formula SAE</div>
-    <h1 style="font-size:clamp(1.9rem,4vw,2.8rem); max-width:20ch;">Front &amp; rear wing design</h1>
+    <h1 style="font-size:clamp(1.9rem,4vw,2.8rem); max-width:20ch;">Front &amp; Rear Wing Design</h1>
     <p style="color:var(--text-dim); font-size:1.05rem; margin-top:1rem;">
-      For the '26-'27 competition year, I have been in charge of designing and manufacturing the front and rear wings for Flame 5. This was done via extensive
-      modeling, simulating, and analyzing to determine how to continually improve the performace of the wings. The final coefficients of lift and downforce were
-      -1.2 and 1.0 respectively.
+      For the '26-'27 competition year, I have been in charge of designing and manufacturing the front and rear wings for Flame 5. This was done via
+      extensive modeling, simulating, and analyzing to determine how to continually improve the performace of the wings. The final coefficients of lift
+      and drag were -1.9 and 1.1 respectively.
     </p>
     <p> Tools used for CFD and the Aero Map: </p>
     <div class="tag-row">
@@ -106,8 +106,8 @@
         <div>
           <h3>3D modeling in SolidWorks</h3>
           <p>Sketches of airfoil profiles were extruded, endplates were added, and models were added to a bluff body model of the whole car.</p>
-          <p>Components designed for Flame 5 included the front wing, the rear wing, and whiskers on the sides of the nose cone to clean up airflow to the rear
-          wing and to direct air more smoothly over the radiator and oil intercooler.</p>
+          <p>Components designed for Flame 5 included the front wing, the rear wing, and whiskers on the sides of the nose cone to clean up airflow to
+            the rear wing and to direct air more smoothly over the radiator and oil intercooler.</p>
         </div>
       </div>
       <div class="step">
@@ -122,9 +122,10 @@
         <span class="step-num">04</span>
         <div>
           <h3>3D aero map</h3>
-          <p>Once the aero package's design was finalized, a full aero map (yaw vs speed vs turn angle) was plotted using sims run in ANSYS Fluent, collecting data 
-            in Excel, and interpolating &amp; graphing that data in MATLAB.</p>
-          <p>Below is an interactive version of that same aero map &mdash; simply input three values within the parameters and see how Flame 5 performs.</p>
+          <p>Once the aero package's design was finalized, a full aero map (yaw vs speed vs turn angle) was plotted using sims run in ANSYS Fluent,
+            collecting data in Excel, and interpolating &amp; graphing that data in MATLAB.</p>
+          <p>Below is an interactive version of that same aero map &mdash; simply input three values within the parameters and see how Flame 5 performs.
+          </p>
         </div>
       </div>
     </div>
@@ -135,15 +136,27 @@
   <!-- ============ AERO MAP EMBED PLACEHOLDER ============ -->
   <section class="block wrap">
     <div class="block-head">
-      <h2>Interactive aero map</h2>
+      <h2>Interactive Aero Map</h2>
       <span class="block-note">Placeholder — embeds once the sweep is complete</span>
     </div>
     <p style="color:var(--text-dim); margin-bottom:1rem;">
-      This section will hold an interactive 3D aero map: query lift and drag coefficients across yaw,
-      speed, and front wing ride height, built from the Fluent CFD sweep and MATLAB interpolation pipeline.
+      In the fall of 2026 Flames Racing completed their first full aero map of our car. I spearheaded completing this project, which involved running 125
+      unique simulations of the car in any situation it might find itself in on the racetrack. We varied the height of the front wing to account for bumps,
+      inclines, or the front end lowering during hard braking, the speed of the car from 10-45 mph for all possible turning speeds, and the turning radius
+      of the car at no turn, 15 ft, 30 ft, 60 ft, and 100 ft.
+    </p>
+    <p style="color:var(--text-dim); margin-bottom:1rem;">
+      While some of these combinations of speed and turning (i.e. a 15 foot turn radius at 45 mph) are unrealistic and will never be experienced by our
+      car, it was important to run all of these sims so that MATLAB could interpolate the data as accurately as possible. The goal of having the most
+      accurate data as possible is to then give the aero maps to our steering and suspension team so that they can tune the car to handle as well as it can
+      for our drivers in each event.
+    </p>
+    <p style="color:var(--text-dim); margin-bottom:1rem;">
+      Below is embedded an interactive version of the aero map, where by inputting a speed, turn radius, and front wing height, you can see what
+      coefficients of drag and lift Flame 5 will experience.
     </p>
     <div class="placeholder-media" style="min-height:340px;">
-      <span><strong>Aero map embed</strong>Cl / Cd vs. yaw, speed, ride height &mdash; coming once the sweep and interpolation are finished</span>
+      <span><strong>Aero map embed</strong>Cl / Cd vs. yaw, speed, ride height &mdash; coming once the MATLAB code can be transferred to JS</span>
     </div>
   </section>
 
