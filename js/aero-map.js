@@ -75,6 +75,7 @@
     const V = num("in-V"), H0 = num("in-H");
     const rText = $("in-R").value.trim().toLowerCase();
     const R = (rText === "" || rText === "inf") ? Infinity : Number(rText);
+    console.log("update ran:", V, H0, R);
     ["out-R", "out-V", "out-H", "out-cd", "out-cl"].forEach(id => $(id).value = "");
     $("aero-note").textContent = demo ? "Demo data shown. Replace js/aero-data.js with the real CFD results." : "";
     Plotly.restyle("plot-cl", { x: [[]], y: [[]], z: [[]] }, [1]);
