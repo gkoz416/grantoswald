@@ -1,7 +1,8 @@
 (function () {
   // ===== CONFIG: must match yawFromR in your MATLAB code =====
-  // PLACEHOLDER value. Replace with Flame 5's real l_r (distance from CG to rear axle).
-  const LR = 0.75;   // meters
+  // fake distance from CG to rear axle. idk how I got it but it's what makes the code know how to call the yaw that each run is defined by.
+  // must stay this number but the actual yaw angle isn't important since we use turn radius rather than yaw angle.
+  const LR = 5.174982375;   // meters
 
   // yaw (degrees) = atan(l_r / R). Straight line (R = Infinity) gives 0.
   function yawFromR(R) {
