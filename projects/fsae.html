@@ -137,7 +137,7 @@
   <section class="block wrap">
     <div class="block-head">
       <h2>Interactive Aero Map</h2>
-      <span class="block-note">Placeholder — embeds once the sweep is complete</span>
+      <span class="block-note">CFD Sweep of Flame 5</span>
     </div>
     <p style="color:var(--text-dim); margin-bottom:1rem;">
       In the fall of 2026 Flames Racing completed their first full aero map of our car. I spearheaded completing this project, which involved running 125
@@ -153,19 +153,17 @@
     </p>
     <p style="color:var(--text-dim); margin-bottom:1rem;">
       Below is embedded an interactive version of the aero map, where by inputting a speed, turn radius, and front wing height, you can see what
-      coefficients of drag and lift Flame 5 will experience.
+      coefficients of drag and lift Flame 5 will experience. A note: while the aero map in MATLAB is able to interpolate on a spline between values,
+      JavaScript does not, and so the values outputted may not be perfectly accurate. Additionally, JS is not able to interpolate values outside of the
+      range of the aero map very well, so inputting values outside of the range will result in inaccurate results. Enjoy!
     </p>
     <section class="block wrap" id="aero-map">
-  <div class="block-head">
-    <h2>Interactive aero map</h2>
-    <span class="block-note">Flame 5 CFD sweep</span>
-  </div>
-
+ 
   <div class="aero-panel">
     <div class="aero-inputs">
-      <label class="aero-row">Turn radius: <input id="in-R" type="text" inputmode="decimal" placeholder="blank = straight"> m</label>
-      <label class="aero-row">Velocity: <input id="in-V" type="text" inputmode="decimal"> m/s</label>
-      <label class="aero-row">Ride height: <input id="in-H" type="text" inputmode="decimal"> mm</label>
+      <label class="aero-row">Turn radius: <input id="in-R" type="text" inputmode="decimal" placeholder="blank = straight"> m (5-inf)</label>
+      <label class="aero-row">Velocity: <input id="in-V" type="text" inputmode="decimal"> m/s (5-20)</label>
+      <label class="aero-row">Ride height: <input id="in-H" type="text" inputmode="decimal"> mm (58.5-88.9)</label>
     </div>
 
     <!-- Car side-view sketch goes here. When ready, replace the placeholder div with:
