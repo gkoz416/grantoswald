@@ -420,3 +420,47 @@ a.part:hover h3 { text-decoration: underline; text-decoration-color: var(--accen
 .slide.active {
   opacity: 1;
 }
+
+/*================= Interactive Aero Map Embed ==========================
+=======================================================================*/
+/* Paste at the bottom of css/style.css */
+.aero-panel {
+  border: 1px solid var(--line-strong);
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr minmax(220px, 40%);
+  grid-template-areas: "inputs sketch" "convert convert" "result result";
+  gap: 1.2rem 2rem;
+}
+.aero-inputs { grid-area: inputs; display: flex; flex-direction: column; gap: 0.9rem; }
+.aero-sketch { grid-area: sketch; min-height: 140px; }
+.aero-sketch img { width: 100%; height: 100%; object-fit: contain; }
+.aero-convert { grid-area: convert; }
+.aero-result { grid-area: result; max-width: none; line-height: 2.2; }
+.aero-row { display: flex; align-items: center; gap: 0.6rem; }
+.aero-panel input {
+  background: var(--bg-panel);
+  border: 1px solid var(--line-strong);
+  color: var(--text);
+  font: inherit;
+  padding: 0.4rem 0.6rem;
+  width: 9rem;
+}
+.aero-panel input.aero-short { width: 5rem; }
+.aero-out {
+  display: inline-block;
+  min-width: 4.5rem;
+  text-align: center;
+  border-bottom: 1px solid var(--accent);
+  color: var(--text);
+}
+.aero-note { color: var(--text-dim); font-size: 0.9rem; margin: 1rem 0; }
+.aero-plots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1rem;
+}
+.aero-plots > div { min-height: 420px; }
+@media (max-width: 640px) {
+  .aero-panel { grid-template-columns: 1fr; grid-template-areas: "inputs" "sketch" "convert" "result"; }
+}
