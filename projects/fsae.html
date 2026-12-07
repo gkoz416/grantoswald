@@ -155,9 +155,51 @@
       Below is embedded an interactive version of the aero map, where by inputting a speed, turn radius, and front wing height, you can see what
       coefficients of drag and lift Flame 5 will experience.
     </p>
-    <div class="placeholder-media" style="min-height:340px;">
-      <span><strong>Aero map embed</strong>Cl / Cd vs. yaw, speed, ride height &mdash; coming once the MATLAB code can be transferred to JS</span>
+    <section class="block wrap" id="aero-map">
+  <div class="block-head">
+    <h2>Interactive aero map</h2>
+    <span class="block-note">Flame 5 CFD sweep</span>
+  </div>
+
+  <div class="aero-panel">
+    <div class="aero-inputs">
+      <label class="aero-row">Turn radius: <input id="in-R" type="text" inputmode="decimal" placeholder="blank = straight"> m</label>
+      <label class="aero-row">Velocity: <input id="in-V" type="text" inputmode="decimal"> m/s</label>
+      <label class="aero-row">Ride height: <input id="in-H" type="text" inputmode="decimal"> mm</label>
     </div>
+
+    <!-- Car side-view sketch goes here. When ready, replace the placeholder div with:
+         <img src="../images/car-side.png" alt="Flame 5 side view"> -->
+    <div class="aero-sketch placeholder-media">
+      <span><strong>Car side view</strong>Sketch to be added</span>
+    </div>
+
+    <div class="aero-convert">
+      in to mm converter: <input id="in-inch" type="text" inputmode="decimal" class="aero-short"> in =
+      <output id="out-mm" class="aero-out"></output> mm
+    </div>
+
+    <p class="aero-result">
+      At R = <output id="out-R" class="aero-out"></output> m,
+      V = <output id="out-V" class="aero-out"></output> m/s, and
+      H = <output id="out-H" class="aero-out"></output> mm,
+      Flame 5 will have a C<sub>d</sub> of <output id="out-cd" class="aero-out"></output>
+      and C<sub>l</sub> of <output id="out-cl" class="aero-out"></output>.
+    </p>
+  </div>
+
+  <p id="aero-note" class="aero-note"></p>
+
+  <div class="aero-plots">
+    <div id="plot-cl"></div>
+    <div id="plot-cd"></div>
+  </div>
+</section>
+
+<!-- ===== 2. Near the bottom of fsae.html, just above </body>, add these three lines ===== -->
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script src="../js/aero-data.js"></script>
+<script src="../js/aero-map.js"></script>
   </section>
 
   <hr class="dim-line wrap">
