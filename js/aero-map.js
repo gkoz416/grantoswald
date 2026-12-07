@@ -61,7 +61,7 @@
         marker: { size: 4, color: data.map(d => d[key]), colorscale: "Viridis",
                   colorbar: { title: key === "cl" ? "Cl" : "Cd", thickness: 12 } } },
       { type: "scatter3d", mode: "markers", name: "Your point", x: [], y: [], z: [],
-        marker: { size: 9, color: "#FF4E1F", symbol: "diamond" } }
+        marker: { size: 4, color: "#FF4E1F", symbol: "diamond" } }
     ], { ...dark, title: { text: title } }, { responsive: true });
   }
   drawPlot("plot-cl", "cl", "Lift coefficient (Cl)");
