@@ -80,7 +80,8 @@
     $("aero-note").textContent = demo ? "Demo data shown. Replace js/aero-data.js with the real CFD results." : "";
     Plotly.restyle("plot-cl", { x: [[]], y: [[]], z: [[]] }, [1]);
     Plotly.restyle("plot-cd", { x: [[]], y: [[]], z: [[]] }, [1]);
-    if (!(V > 0) || isNaN(H0) || isNaN(R) || R <= 0) return;
+    if (!(R > 0)) { $("aero-note").textContent = "Turn radius must be greater than 0. Leave it blank (or type inf) for a straight line."; return; }
+    if (!(V > 0) || isNaN(H0)) return;
 
     const yaw = yawFromR(R);
     const yc = clamp(yaw, Y), vc = clamp(V, S), hc = clamp(H0, H);
