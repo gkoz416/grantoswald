@@ -48,9 +48,9 @@
 
   // ===== 3D plots =====
   const dark = {
-    paper_bgcolor: "rgba(0,0,0,0)", font: { color: "#EDEDE7" }, margin: { l: 0, r: 0, t: 40, b: 0 },
+    paper_bgcolor: "rgba(0,0,0,0)", font: { color: "#1A1A1A" }, margin: { l: 0, r: 0, t: 40, b: 0 },
     scene: ["xaxis", "yaxis", "zaxis"].reduce((o, a, n) => {
-      o[a] = { title: ["Yaw (deg)", "Speed (m/s)", "Ride height (mm)"][n], gridcolor: "#31353C", zerolinecolor: "#31353C" };
+      o[a] = { title: ["Yaw (deg)", "Speed (m/s)", "Ride height (mm)"][n], gridcolor: "#D6D2C8", zerolinecolor: "#D6D2C8" };
       return o;
     }, {})
   };
@@ -61,7 +61,7 @@
         marker: { size: 4, color: data.map(d => d[key]), colorscale: "Viridis",
                   colorbar: { title: key === "cl" ? "Cl" : "Cd", thickness: 12 } } },
       { type: "scatter3d", mode: "markers", name: "Your point", x: [], y: [], z: [],
-        marker: { size: 4, color: "#FF4E1F", symbol: "diamond" } }
+        marker: { size: 4, color: "#1A1A1A", symbol: "diamond", line: { color: "#FFFFFF", width: 1 } }
     ], { ...dark, title: { text: title } }, { responsive: true });
   }
   drawPlot("plot-cl", "cl", "Lift coefficient (Cl)");
